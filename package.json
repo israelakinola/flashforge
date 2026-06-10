@@ -1,0 +1,29 @@
+{
+  "name": "flashforge",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/server.js"
+  },
+  "keywords": ["ai", "flashcards", "llm", "hono", "openai"],
+  "author": "",
+  "license": "MIT",
+  "description": "AI-powered flashcard generator API built with Hono and structured LLM output",
+  "dependencies": {
+    "@hono/node-server": "^2.0.4",
+    "@hono/zod-validator": "^0.8.0",
+    "dotenv": "^17.4.2",
+    "hono": "^4.12.23",
+    "openai": "^6.42.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
